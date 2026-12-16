@@ -1,0 +1,7 @@
+variable,description,k,moran_i,expected_i,permutation_p_value,permutations,z_score_permutation,permutation_mean,permutation_sd,n,symmetric_neighbor_links,row_standardized,islands,components
+price_per_m2_tl,Original price per m²,6,0.66618272511,-0.00338983050847,0.0001,9999,22.1952879677,-0.00359999559826,0.030178307066,296,True,True,0,1
+log_price_per_m2_tl,Natural log of price per m²,6,0.635921649636,-0.00338983050847,0.0001,9999,21.2154286502,-0.00329779455024,0.0301314397787,296,True,True,0,1
+price_per_m2_tl,Original price per m²,8,0.626924906827,-0.00338983050847,0.0001,9999,24.0225887792,-0.0033189432446,0.0262367796232,296,True,True,0,1
+log_price_per_m2_tl,Natural log of price per m²,8,0.600466945924,-0.00338983050847,0.0001,9999,23.4795504515,-0.00352686470343,0.0257255357956,296,True,True,0,1
+price_per_m2_tl,Original price per m²,10,0.603972375068,-0.00338983050847,0.0001,9999,26.2032365567,-0.00348792930348,0.023183803321,296,True,True,0,1
+log_price_per_m2_tl,Natural log of price per m²,10,0.58404995208,-0.00338983050847,0.0001,9999,25.495658075,-0.00335322656479,0.023040493884,296,True,True,0,1

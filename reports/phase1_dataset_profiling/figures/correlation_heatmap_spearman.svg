@@ -1,0 +1,444 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="820" viewBox="0 0 990 820">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#22303c} .axis{stroke:#6b7280;stroke-width:1} .grid{stroke:#e5e7eb;stroke-width:1} .small{font-size:12px} .title{font-size:22px;font-weight:bold}</style>
+<text x="495.0" y="28" text-anchor="middle" class="title">Spearman correlations</text>
+<text x="262" y="103.12" text-anchor="end" font-size="10">area_m2</text>
+<text transform="translate(293.8 75) rotate(-65)" font-size="9">area_m2</text>
+<rect x="270" y="80" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="304" y="80" width="34" height="34" fill="#8594f5" stroke="white"/>
+<rect x="338" y="80" width="34" height="34" fill="#f5d7d3" stroke="white"/>
+<rect x="372" y="80" width="34" height="34" fill="#f5d5d0" stroke="white"/>
+<rect x="406" y="80" width="34" height="34" fill="#d6daf5" stroke="white"/>
+<rect x="440" y="80" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="474" y="80" width="34" height="34" fill="#eaebf5" stroke="white"/>
+<rect x="508" y="80" width="34" height="34" fill="#f5eae8" stroke="white"/>
+<rect x="542" y="80" width="34" height="34" fill="#f5f4f3" stroke="white"/>
+<rect x="576" y="80" width="34" height="34" fill="#f5f3f3" stroke="white"/>
+<rect x="610" y="80" width="34" height="34" fill="#e2e5f5" stroke="white"/>
+<rect x="644" y="80" width="34" height="34" fill="#d4d8f5" stroke="white"/>
+<rect x="678" y="80" width="34" height="34" fill="#d1d6f5" stroke="white"/>
+<rect x="712" y="80" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="746" y="80" width="34" height="34" fill="#f5e5e3" stroke="white"/>
+<rect x="780" y="80" width="34" height="34" fill="#f5d4cf" stroke="white"/>
+<rect x="814" y="80" width="34" height="34" fill="#eeeff5" stroke="white"/>
+<rect x="848" y="80" width="34" height="34" fill="#d1d5f5" stroke="white"/>
+<rect x="882" y="80" width="34" height="34" fill="#f5eceb" stroke="white"/>
+<rect x="916" y="80" width="34" height="34" fill="#f5efee" stroke="white"/>
+<text x="262" y="137.12" text-anchor="end" font-size="10">price_tl</text>
+<text transform="translate(327.8 75) rotate(-65)" font-size="9">price_tl</text>
+<rect x="270" y="114" width="34" height="34" fill="#8594f5" stroke="white"/>
+<rect x="304" y="114" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="338" y="114" width="34" height="34" fill="#b6bef5" stroke="white"/>
+<rect x="372" y="114" width="34" height="34" fill="#f1f1f5" stroke="white"/>
+<rect x="406" y="114" width="34" height="34" fill="#f5d7d2" stroke="white"/>
+<rect x="440" y="114" width="34" height="34" fill="#bfc7f5" stroke="white"/>
+<rect x="474" y="114" width="34" height="34" fill="#f1f1f5" stroke="white"/>
+<rect x="508" y="114" width="34" height="34" fill="#f5e0dd" stroke="white"/>
+<rect x="542" y="114" width="34" height="34" fill="#e3e5f5" stroke="white"/>
+<rect x="576" y="114" width="34" height="34" fill="#f5e1df" stroke="white"/>
+<rect x="610" y="114" width="34" height="34" fill="#f5ddd9" stroke="white"/>
+<rect x="644" y="114" width="34" height="34" fill="#f5d8d4" stroke="white"/>
+<rect x="678" y="114" width="34" height="34" fill="#f5e9e7" stroke="white"/>
+<rect x="712" y="114" width="34" height="34" fill="#f5d8d4" stroke="white"/>
+<rect x="746" y="114" width="34" height="34" fill="#f5cbc5" stroke="white"/>
+<rect x="780" y="114" width="34" height="34" fill="#f5c2bb" stroke="white"/>
+<rect x="814" y="114" width="34" height="34" fill="#edeef5" stroke="white"/>
+<rect x="848" y="114" width="34" height="34" fill="#f5d5d0" stroke="white"/>
+<rect x="882" y="114" width="34" height="34" fill="#f5d0cb" stroke="white"/>
+<rect x="916" y="114" width="34" height="34" fill="#f5c9c2" stroke="white"/>
+<text x="262" y="171.12" text-anchor="end" font-size="10">price_per_m2_tl</text>
+<text transform="translate(361.8 75) rotate(-65)" font-size="9">price_per_m2_tl</text>
+<rect x="270" y="148" width="34" height="34" fill="#f5d7d3" stroke="white"/>
+<rect x="304" y="148" width="34" height="34" fill="#b6bef5" stroke="white"/>
+<rect x="338" y="148" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="372" y="148" width="34" height="34" fill="#a9b3f5" stroke="white"/>
+<rect x="406" y="148" width="34" height="34" fill="#f59e90" stroke="white"/>
+<rect x="440" y="148" width="34" height="34" fill="#c6ccf5" stroke="white"/>
+<rect x="474" y="148" width="34" height="34" fill="#f5eae8" stroke="white"/>
+<rect x="508" y="148" width="34" height="34" fill="#f5ebe9" stroke="white"/>
+<rect x="542" y="148" width="34" height="34" fill="#d8dcf5" stroke="white"/>
+<rect x="576" y="148" width="34" height="34" fill="#f5d6d1" stroke="white"/>
+<rect x="610" y="148" width="34" height="34" fill="#f5aea3" stroke="white"/>
+<rect x="644" y="148" width="34" height="34" fill="#f5a295" stroke="white"/>
+<rect x="678" y="148" width="34" height="34" fill="#f5b9b0" stroke="white"/>
+<rect x="712" y="148" width="34" height="34" fill="#f5aca1" stroke="white"/>
+<rect x="746" y="148" width="34" height="34" fill="#f5cdc7" stroke="white"/>
+<rect x="780" y="148" width="34" height="34" fill="#f5d9d5" stroke="white"/>
+<rect x="814" y="148" width="34" height="34" fill="#f5f4f4" stroke="white"/>
+<rect x="848" y="148" width="34" height="34" fill="#f59688" stroke="white"/>
+<rect x="882" y="148" width="34" height="34" fill="#f5cec8" stroke="white"/>
+<rect x="916" y="148" width="34" height="34" fill="#f5bcb3" stroke="white"/>
+<text x="262" y="205.12" text-anchor="end" font-size="10">kaks_emsal</text>
+<text transform="translate(395.8 75) rotate(-65)" font-size="9">kaks_emsal</text>
+<rect x="270" y="182" width="34" height="34" fill="#f5d5d0" stroke="white"/>
+<rect x="304" y="182" width="34" height="34" fill="#f1f1f5" stroke="white"/>
+<rect x="338" y="182" width="34" height="34" fill="#a9b3f5" stroke="white"/>
+<rect x="372" y="182" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="406" y="182" width="34" height="34" fill="#f5c5bd" stroke="white"/>
+<rect x="440" y="182" width="34" height="34" fill="#f5e5e2" stroke="white"/>
+<rect x="474" y="182" width="34" height="34" fill="#f5d3ce" stroke="white"/>
+<rect x="508" y="182" width="34" height="34" fill="#e8eaf5" stroke="white"/>
+<rect x="542" y="182" width="34" height="34" fill="#dfe2f5" stroke="white"/>
+<rect x="576" y="182" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<rect x="610" y="182" width="34" height="34" fill="#f5b9b0" stroke="white"/>
+<rect x="644" y="182" width="34" height="34" fill="#f5c1ba" stroke="white"/>
+<rect x="678" y="182" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<rect x="712" y="182" width="34" height="34" fill="#f5c0b8" stroke="white"/>
+<rect x="746" y="182" width="34" height="34" fill="#f5edec" stroke="white"/>
+<rect x="780" y="182" width="34" height="34" fill="#d8dcf5" stroke="white"/>
+<rect x="814" y="182" width="34" height="34" fill="#f5ccc6" stroke="white"/>
+<rect x="848" y="182" width="34" height="34" fill="#f5bcb3" stroke="white"/>
+<rect x="882" y="182" width="34" height="34" fill="#f5e2e0" stroke="white"/>
+<rect x="916" y="182" width="34" height="34" fill="#f5e3e0" stroke="white"/>
+<text x="262" y="239.12" text-anchor="end" font-size="10">latitude</text>
+<text transform="translate(429.8 75) rotate(-65)" font-size="9">latitude</text>
+<rect x="270" y="216" width="34" height="34" fill="#d6daf5" stroke="white"/>
+<rect x="304" y="216" width="34" height="34" fill="#f5d7d2" stroke="white"/>
+<rect x="338" y="216" width="34" height="34" fill="#f59e90" stroke="white"/>
+<rect x="372" y="216" width="34" height="34" fill="#f5c5bd" stroke="white"/>
+<rect x="406" y="216" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="440" y="216" width="34" height="34" fill="#f5f1f0" stroke="white"/>
+<rect x="474" y="216" width="34" height="34" fill="#d3d8f5" stroke="white"/>
+<rect x="508" y="216" width="34" height="34" fill="#eeeef5" stroke="white"/>
+<rect x="542" y="216" width="34" height="34" fill="#f5d3ce" stroke="white"/>
+<rect x="576" y="216" width="34" height="34" fill="#bac2f5" stroke="white"/>
+<rect x="610" y="216" width="34" height="34" fill="#7687f5" stroke="white"/>
+<rect x="644" y="216" width="34" height="34" fill="#929ff5" stroke="white"/>
+<rect x="678" y="216" width="34" height="34" fill="#c9cff5" stroke="white"/>
+<rect x="712" y="216" width="34" height="34" fill="#b0b9f5" stroke="white"/>
+<rect x="746" y="216" width="34" height="34" fill="#f5eeed" stroke="white"/>
+<rect x="780" y="216" width="34" height="34" fill="#f5dbd7" stroke="white"/>
+<rect x="814" y="216" width="34" height="34" fill="#e7e9f5" stroke="white"/>
+<rect x="848" y="216" width="34" height="34" fill="#6578f5" stroke="white"/>
+<rect x="882" y="216" width="34" height="34" fill="#f5edec" stroke="white"/>
+<rect x="916" y="216" width="34" height="34" fill="#c7cdf5" stroke="white"/>
+<text x="262" y="273.12" text-anchor="end" font-size="10">longitude</text>
+<text transform="translate(463.8 75) rotate(-65)" font-size="9">longitude</text>
+<rect x="270" y="250" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="304" y="250" width="34" height="34" fill="#bfc7f5" stroke="white"/>
+<rect x="338" y="250" width="34" height="34" fill="#c6ccf5" stroke="white"/>
+<rect x="372" y="250" width="34" height="34" fill="#f5e5e2" stroke="white"/>
+<rect x="406" y="250" width="34" height="34" fill="#f5f1f0" stroke="white"/>
+<rect x="440" y="250" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="474" y="250" width="34" height="34" fill="#e1e4f5" stroke="white"/>
+<rect x="508" y="250" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<rect x="542" y="250" width="34" height="34" fill="#e9eaf5" stroke="white"/>
+<rect x="576" y="250" width="34" height="34" fill="#e8eaf5" stroke="white"/>
+<rect x="610" y="250" width="34" height="34" fill="#f5f2f2" stroke="white"/>
+<rect x="644" y="250" width="34" height="34" fill="#f5e5e3" stroke="white"/>
+<rect x="678" y="250" width="34" height="34" fill="#f5e3e0" stroke="white"/>
+<rect x="712" y="250" width="34" height="34" fill="#f5e4e2" stroke="white"/>
+<rect x="746" y="250" width="34" height="34" fill="#f59181" stroke="white"/>
+<rect x="780" y="250" width="34" height="34" fill="#f59586" stroke="white"/>
+<rect x="814" y="250" width="34" height="34" fill="#9da9f5" stroke="white"/>
+<rect x="848" y="250" width="34" height="34" fill="#f5e3e1" stroke="white"/>
+<rect x="882" y="250" width="34" height="34" fill="#f5a194" stroke="white"/>
+<rect x="916" y="250" width="34" height="34" fill="#f59384" stroke="white"/>
+<text x="262" y="307.12" text-anchor="end" font-size="10">NDVI_1</text>
+<text transform="translate(497.8 75) rotate(-65)" font-size="9">NDVI_1</text>
+<rect x="270" y="284" width="34" height="34" fill="#eaebf5" stroke="white"/>
+<rect x="304" y="284" width="34" height="34" fill="#f1f1f5" stroke="white"/>
+<rect x="338" y="284" width="34" height="34" fill="#f5eae8" stroke="white"/>
+<rect x="372" y="284" width="34" height="34" fill="#f5d3ce" stroke="white"/>
+<rect x="406" y="284" width="34" height="34" fill="#d3d8f5" stroke="white"/>
+<rect x="440" y="284" width="34" height="34" fill="#e1e4f5" stroke="white"/>
+<rect x="474" y="284" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="508" y="284" width="34" height="34" fill="#f5b2a7" stroke="white"/>
+<rect x="542" y="284" width="34" height="34" fill="#f5c2ba" stroke="white"/>
+<rect x="576" y="284" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="610" y="284" width="34" height="34" fill="#cfd4f5" stroke="white"/>
+<rect x="644" y="284" width="34" height="34" fill="#e2e4f5" stroke="white"/>
+<rect x="678" y="284" width="34" height="34" fill="#f5f3f2" stroke="white"/>
+<rect x="712" y="284" width="34" height="34" fill="#e1e4f5" stroke="white"/>
+<rect x="746" y="284" width="34" height="34" fill="#f5e9e7" stroke="white"/>
+<rect x="780" y="284" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<rect x="814" y="284" width="34" height="34" fill="#e5e7f5" stroke="white"/>
+<rect x="848" y="284" width="34" height="34" fill="#d1d6f5" stroke="white"/>
+<rect x="882" y="284" width="34" height="34" fill="#f5edec" stroke="white"/>
+<rect x="916" y="284" width="34" height="34" fill="#eeeff5" stroke="white"/>
+<text x="262" y="341.12" text-anchor="end" font-size="10">NDBI_1</text>
+<text transform="translate(531.8 75) rotate(-65)" font-size="9">NDBI_1</text>
+<rect x="270" y="318" width="34" height="34" fill="#f5eae8" stroke="white"/>
+<rect x="304" y="318" width="34" height="34" fill="#f5e0dd" stroke="white"/>
+<rect x="338" y="318" width="34" height="34" fill="#f5ebe9" stroke="white"/>
+<rect x="372" y="318" width="34" height="34" fill="#e8eaf5" stroke="white"/>
+<rect x="406" y="318" width="34" height="34" fill="#eeeef5" stroke="white"/>
+<rect x="440" y="318" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<rect x="474" y="318" width="34" height="34" fill="#f5b2a7" stroke="white"/>
+<rect x="508" y="318" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="542" y="318" width="34" height="34" fill="#f5c9c2" stroke="white"/>
+<rect x="576" y="318" width="34" height="34" fill="#f5f3f3" stroke="white"/>
+<rect x="610" y="318" width="34" height="34" fill="#edeef5" stroke="white"/>
+<rect x="644" y="318" width="34" height="34" fill="#eaebf5" stroke="white"/>
+<rect x="678" y="318" width="34" height="34" fill="#e9eaf5" stroke="white"/>
+<rect x="712" y="318" width="34" height="34" fill="#f3f3f5" stroke="white"/>
+<rect x="746" y="318" width="34" height="34" fill="#eaecf5" stroke="white"/>
+<rect x="780" y="318" width="34" height="34" fill="#edeef5" stroke="white"/>
+<rect x="814" y="318" width="34" height="34" fill="#f5ecea" stroke="white"/>
+<rect x="848" y="318" width="34" height="34" fill="#ebecf5" stroke="white"/>
+<rect x="882" y="318" width="34" height="34" fill="#eeeff5" stroke="white"/>
+<rect x="916" y="318" width="34" height="34" fill="#d9ddf5" stroke="white"/>
+<text x="262" y="375.12" text-anchor="end" font-size="10">MNDWI_1</text>
+<text transform="translate(565.8 75) rotate(-65)" font-size="9">MNDWI_1</text>
+<rect x="270" y="352" width="34" height="34" fill="#f5f4f3" stroke="white"/>
+<rect x="304" y="352" width="34" height="34" fill="#e3e5f5" stroke="white"/>
+<rect x="338" y="352" width="34" height="34" fill="#d8dcf5" stroke="white"/>
+<rect x="372" y="352" width="34" height="34" fill="#dfe2f5" stroke="white"/>
+<rect x="406" y="352" width="34" height="34" fill="#f5d3ce" stroke="white"/>
+<rect x="440" y="352" width="34" height="34" fill="#e9eaf5" stroke="white"/>
+<rect x="474" y="352" width="34" height="34" fill="#f5c2ba" stroke="white"/>
+<rect x="508" y="352" width="34" height="34" fill="#f5c9c2" stroke="white"/>
+<rect x="542" y="352" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="576" y="352" width="34" height="34" fill="#f5dfdc" stroke="white"/>
+<rect x="610" y="352" width="34" height="34" fill="#f5cbc4" stroke="white"/>
+<rect x="644" y="352" width="34" height="34" fill="#f5d8d3" stroke="white"/>
+<rect x="678" y="352" width="34" height="34" fill="#f5dcd8" stroke="white"/>
+<rect x="712" y="352" width="34" height="34" fill="#f5ddd9" stroke="white"/>
+<rect x="746" y="352" width="34" height="34" fill="#f5eeed" stroke="white"/>
+<rect x="780" y="352" width="34" height="34" fill="#e2e4f5" stroke="white"/>
+<rect x="814" y="352" width="34" height="34" fill="#f3f4f5" stroke="white"/>
+<rect x="848" y="352" width="34" height="34" fill="#f5d0ca" stroke="white"/>
+<rect x="882" y="352" width="34" height="34" fill="#f5f0ef" stroke="white"/>
+<rect x="916" y="352" width="34" height="34" fill="#f5d1cb" stroke="white"/>
+<text x="262" y="409.12" text-anchor="end" font-size="10">Slope_1</text>
+<text transform="translate(599.8 75) rotate(-65)" font-size="9">Slope_1</text>
+<rect x="270" y="386" width="34" height="34" fill="#f5f3f3" stroke="white"/>
+<rect x="304" y="386" width="34" height="34" fill="#f5e1df" stroke="white"/>
+<rect x="338" y="386" width="34" height="34" fill="#f5d6d1" stroke="white"/>
+<rect x="372" y="386" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<rect x="406" y="386" width="34" height="34" fill="#bac2f5" stroke="white"/>
+<rect x="440" y="386" width="34" height="34" fill="#e8eaf5" stroke="white"/>
+<rect x="474" y="386" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="508" y="386" width="34" height="34" fill="#f5f3f3" stroke="white"/>
+<rect x="542" y="386" width="34" height="34" fill="#f5dfdc" stroke="white"/>
+<rect x="576" y="386" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="610" y="386" width="34" height="34" fill="#b1baf5" stroke="white"/>
+<rect x="644" y="386" width="34" height="34" fill="#c9cff5" stroke="white"/>
+<rect x="678" y="386" width="34" height="34" fill="#eaecf5" stroke="white"/>
+<rect x="712" y="386" width="34" height="34" fill="#d4d9f5" stroke="white"/>
+<rect x="746" y="386" width="34" height="34" fill="#f5f1f1" stroke="white"/>
+<rect x="780" y="386" width="34" height="34" fill="#f5e7e5" stroke="white"/>
+<rect x="814" y="386" width="34" height="34" fill="#e6e8f5" stroke="white"/>
+<rect x="848" y="386" width="34" height="34" fill="#bdc4f5" stroke="white"/>
+<rect x="882" y="386" width="34" height="34" fill="#efeff5" stroke="white"/>
+<rect x="916" y="386" width="34" height="34" fill="#e1e4f5" stroke="white"/>
+<text x="262" y="443.12" text-anchor="end" font-size="10">Elevation_1</text>
+<text transform="translate(633.8 75) rotate(-65)" font-size="9">Elevation_1</text>
+<rect x="270" y="420" width="34" height="34" fill="#e2e5f5" stroke="white"/>
+<rect x="304" y="420" width="34" height="34" fill="#f5ddd9" stroke="white"/>
+<rect x="338" y="420" width="34" height="34" fill="#f5aea3" stroke="white"/>
+<rect x="372" y="420" width="34" height="34" fill="#f5b9b0" stroke="white"/>
+<rect x="406" y="420" width="34" height="34" fill="#7687f5" stroke="white"/>
+<rect x="440" y="420" width="34" height="34" fill="#f5f2f2" stroke="white"/>
+<rect x="474" y="420" width="34" height="34" fill="#cfd4f5" stroke="white"/>
+<rect x="508" y="420" width="34" height="34" fill="#edeef5" stroke="white"/>
+<rect x="542" y="420" width="34" height="34" fill="#f5cbc4" stroke="white"/>
+<rect x="576" y="420" width="34" height="34" fill="#b1baf5" stroke="white"/>
+<rect x="610" y="420" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="644" y="420" width="34" height="34" fill="#96a3f5" stroke="white"/>
+<rect x="678" y="420" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="712" y="420" width="34" height="34" fill="#a4aef5" stroke="white"/>
+<rect x="746" y="420" width="34" height="34" fill="#eff0f5" stroke="white"/>
+<rect x="780" y="420" width="34" height="34" fill="#f5cfc9" stroke="white"/>
+<rect x="814" y="420" width="34" height="34" fill="#e6e8f5" stroke="white"/>
+<rect x="848" y="420" width="34" height="34" fill="#7384f5" stroke="white"/>
+<rect x="882" y="420" width="34" height="34" fill="#f1f1f5" stroke="white"/>
+<rect x="916" y="420" width="34" height="34" fill="#bec5f5" stroke="white"/>
+<text x="262" y="477.12" text-anchor="end" font-size="10">distance_to_highway_km</text>
+<text transform="translate(667.8 75) rotate(-65)" font-size="9">distance_to_highway_km</text>
+<rect x="270" y="454" width="34" height="34" fill="#d4d8f5" stroke="white"/>
+<rect x="304" y="454" width="34" height="34" fill="#f5d8d4" stroke="white"/>
+<rect x="338" y="454" width="34" height="34" fill="#f5a295" stroke="white"/>
+<rect x="372" y="454" width="34" height="34" fill="#f5c1ba" stroke="white"/>
+<rect x="406" y="454" width="34" height="34" fill="#929ff5" stroke="white"/>
+<rect x="440" y="454" width="34" height="34" fill="#f5e5e3" stroke="white"/>
+<rect x="474" y="454" width="34" height="34" fill="#e2e4f5" stroke="white"/>
+<rect x="508" y="454" width="34" height="34" fill="#eaebf5" stroke="white"/>
+<rect x="542" y="454" width="34" height="34" fill="#f5d8d3" stroke="white"/>
+<rect x="576" y="454" width="34" height="34" fill="#c9cff5" stroke="white"/>
+<rect x="610" y="454" width="34" height="34" fill="#96a3f5" stroke="white"/>
+<rect x="644" y="454" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="678" y="454" width="34" height="34" fill="#c6ccf5" stroke="white"/>
+<rect x="712" y="454" width="34" height="34" fill="#9aa6f5" stroke="white"/>
+<rect x="746" y="454" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="780" y="454" width="34" height="34" fill="#f3f3f5" stroke="white"/>
+<rect x="814" y="454" width="34" height="34" fill="#f0f0f5" stroke="white"/>
+<rect x="848" y="454" width="34" height="34" fill="#8c9af5" stroke="white"/>
+<rect x="882" y="454" width="34" height="34" fill="#d1d6f5" stroke="white"/>
+<rect x="916" y="454" width="34" height="34" fill="#c1c8f5" stroke="white"/>
+<text x="262" y="511.12" text-anchor="end" font-size="10">distance_to_main_road_km</text>
+<text transform="translate(701.8 75) rotate(-65)" font-size="9">distance_to_main_road_km</text>
+<rect x="270" y="488" width="34" height="34" fill="#d1d6f5" stroke="white"/>
+<rect x="304" y="488" width="34" height="34" fill="#f5e9e7" stroke="white"/>
+<rect x="338" y="488" width="34" height="34" fill="#f5b9b0" stroke="white"/>
+<rect x="372" y="488" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<rect x="406" y="488" width="34" height="34" fill="#c9cff5" stroke="white"/>
+<rect x="440" y="488" width="34" height="34" fill="#f5e3e0" stroke="white"/>
+<rect x="474" y="488" width="34" height="34" fill="#f5f3f2" stroke="white"/>
+<rect x="508" y="488" width="34" height="34" fill="#e9eaf5" stroke="white"/>
+<rect x="542" y="488" width="34" height="34" fill="#f5dcd8" stroke="white"/>
+<rect x="576" y="488" width="34" height="34" fill="#eaecf5" stroke="white"/>
+<rect x="610" y="488" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="644" y="488" width="34" height="34" fill="#c6ccf5" stroke="white"/>
+<rect x="678" y="488" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="712" y="488" width="34" height="34" fill="#c0c7f5" stroke="white"/>
+<rect x="746" y="488" width="34" height="34" fill="#dbdef5" stroke="white"/>
+<rect x="780" y="488" width="34" height="34" fill="#ecedf5" stroke="white"/>
+<rect x="814" y="488" width="34" height="34" fill="#eeeff5" stroke="white"/>
+<rect x="848" y="488" width="34" height="34" fill="#c1c8f5" stroke="white"/>
+<rect x="882" y="488" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="916" y="488" width="34" height="34" fill="#d8dbf5" stroke="white"/>
+<text x="262" y="545.12" text-anchor="end" font-size="10">distance_to_bus_stop_km</text>
+<text transform="translate(735.8 75) rotate(-65)" font-size="9">distance_to_bus_stop_km</text>
+<rect x="270" y="522" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="304" y="522" width="34" height="34" fill="#f5d8d4" stroke="white"/>
+<rect x="338" y="522" width="34" height="34" fill="#f5aca1" stroke="white"/>
+<rect x="372" y="522" width="34" height="34" fill="#f5c0b8" stroke="white"/>
+<rect x="406" y="522" width="34" height="34" fill="#b0b9f5" stroke="white"/>
+<rect x="440" y="522" width="34" height="34" fill="#f5e4e2" stroke="white"/>
+<rect x="474" y="522" width="34" height="34" fill="#e1e4f5" stroke="white"/>
+<rect x="508" y="522" width="34" height="34" fill="#f3f3f5" stroke="white"/>
+<rect x="542" y="522" width="34" height="34" fill="#f5ddd9" stroke="white"/>
+<rect x="576" y="522" width="34" height="34" fill="#d4d9f5" stroke="white"/>
+<rect x="610" y="522" width="34" height="34" fill="#a4aef5" stroke="white"/>
+<rect x="644" y="522" width="34" height="34" fill="#9aa6f5" stroke="white"/>
+<rect x="678" y="522" width="34" height="34" fill="#c0c7f5" stroke="white"/>
+<rect x="712" y="522" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="746" y="522" width="34" height="34" fill="#d3d8f5" stroke="white"/>
+<rect x="780" y="522" width="34" height="34" fill="#f1f2f5" stroke="white"/>
+<rect x="814" y="522" width="34" height="34" fill="#e5e7f5" stroke="white"/>
+<rect x="848" y="522" width="34" height="34" fill="#a8b2f5" stroke="white"/>
+<rect x="882" y="522" width="34" height="34" fill="#d6daf5" stroke="white"/>
+<rect x="916" y="522" width="34" height="34" fill="#d2d6f5" stroke="white"/>
+<text x="262" y="579.12" text-anchor="end" font-size="10">distance_to_school_km</text>
+<text transform="translate(769.8 75) rotate(-65)" font-size="9">distance_to_school_km</text>
+<rect x="270" y="556" width="34" height="34" fill="#f5e5e3" stroke="white"/>
+<rect x="304" y="556" width="34" height="34" fill="#f5cbc5" stroke="white"/>
+<rect x="338" y="556" width="34" height="34" fill="#f5cdc7" stroke="white"/>
+<rect x="372" y="556" width="34" height="34" fill="#f5edec" stroke="white"/>
+<rect x="406" y="556" width="34" height="34" fill="#f5eeed" stroke="white"/>
+<rect x="440" y="556" width="34" height="34" fill="#f59181" stroke="white"/>
+<rect x="474" y="556" width="34" height="34" fill="#f5e9e7" stroke="white"/>
+<rect x="508" y="556" width="34" height="34" fill="#eaecf5" stroke="white"/>
+<rect x="542" y="556" width="34" height="34" fill="#f5eeed" stroke="white"/>
+<rect x="576" y="556" width="34" height="34" fill="#f5f1f1" stroke="white"/>
+<rect x="610" y="556" width="34" height="34" fill="#eff0f5" stroke="white"/>
+<rect x="644" y="556" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="678" y="556" width="34" height="34" fill="#dbdef5" stroke="white"/>
+<rect x="712" y="556" width="34" height="34" fill="#d3d8f5" stroke="white"/>
+<rect x="746" y="556" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="780" y="556" width="34" height="34" fill="#8594f5" stroke="white"/>
+<rect x="814" y="556" width="34" height="34" fill="#f5cdc7" stroke="white"/>
+<rect x="848" y="556" width="34" height="34" fill="#e2e5f5" stroke="white"/>
+<rect x="882" y="556" width="34" height="34" fill="#6f81f5" stroke="white"/>
+<rect x="916" y="556" width="34" height="34" fill="#8695f5" stroke="white"/>
+<text x="262" y="613.12" text-anchor="end" font-size="10">distance_to_hospital_km</text>
+<text transform="translate(803.8 75) rotate(-65)" font-size="9">distance_to_hospital_km</text>
+<rect x="270" y="590" width="34" height="34" fill="#f5d4cf" stroke="white"/>
+<rect x="304" y="590" width="34" height="34" fill="#f5c2bb" stroke="white"/>
+<rect x="338" y="590" width="34" height="34" fill="#f5d9d5" stroke="white"/>
+<rect x="372" y="590" width="34" height="34" fill="#d8dcf5" stroke="white"/>
+<rect x="406" y="590" width="34" height="34" fill="#f5dbd7" stroke="white"/>
+<rect x="440" y="590" width="34" height="34" fill="#f59586" stroke="white"/>
+<rect x="474" y="590" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<rect x="508" y="590" width="34" height="34" fill="#edeef5" stroke="white"/>
+<rect x="542" y="590" width="34" height="34" fill="#e2e4f5" stroke="white"/>
+<rect x="576" y="590" width="34" height="34" fill="#f5e7e5" stroke="white"/>
+<rect x="610" y="590" width="34" height="34" fill="#f5cfc9" stroke="white"/>
+<rect x="644" y="590" width="34" height="34" fill="#f3f3f5" stroke="white"/>
+<rect x="678" y="590" width="34" height="34" fill="#ecedf5" stroke="white"/>
+<rect x="712" y="590" width="34" height="34" fill="#f1f2f5" stroke="white"/>
+<rect x="746" y="590" width="34" height="34" fill="#8594f5" stroke="white"/>
+<rect x="780" y="590" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="814" y="590" width="34" height="34" fill="#f5c0b8" stroke="white"/>
+<rect x="848" y="590" width="34" height="34" fill="#f5e3e1" stroke="white"/>
+<rect x="882" y="590" width="34" height="34" fill="#8f9df5" stroke="white"/>
+<rect x="916" y="590" width="34" height="34" fill="#b4bcf5" stroke="white"/>
+<text x="262" y="647.12" text-anchor="end" font-size="10">distance_to_park_km</text>
+<text transform="translate(837.8 75) rotate(-65)" font-size="9">distance_to_park_km</text>
+<rect x="270" y="624" width="34" height="34" fill="#eeeff5" stroke="white"/>
+<rect x="304" y="624" width="34" height="34" fill="#edeef5" stroke="white"/>
+<rect x="338" y="624" width="34" height="34" fill="#f5f4f4" stroke="white"/>
+<rect x="372" y="624" width="34" height="34" fill="#f5ccc6" stroke="white"/>
+<rect x="406" y="624" width="34" height="34" fill="#e7e9f5" stroke="white"/>
+<rect x="440" y="624" width="34" height="34" fill="#9da9f5" stroke="white"/>
+<rect x="474" y="624" width="34" height="34" fill="#e5e7f5" stroke="white"/>
+<rect x="508" y="624" width="34" height="34" fill="#f5ecea" stroke="white"/>
+<rect x="542" y="624" width="34" height="34" fill="#f3f4f5" stroke="white"/>
+<rect x="576" y="624" width="34" height="34" fill="#e6e8f5" stroke="white"/>
+<rect x="610" y="624" width="34" height="34" fill="#e6e8f5" stroke="white"/>
+<rect x="644" y="624" width="34" height="34" fill="#f0f0f5" stroke="white"/>
+<rect x="678" y="624" width="34" height="34" fill="#eeeff5" stroke="white"/>
+<rect x="712" y="624" width="34" height="34" fill="#e5e7f5" stroke="white"/>
+<rect x="746" y="624" width="34" height="34" fill="#f5cdc7" stroke="white"/>
+<rect x="780" y="624" width="34" height="34" fill="#f5c0b8" stroke="white"/>
+<rect x="814" y="624" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="848" y="624" width="34" height="34" fill="#e5e7f5" stroke="white"/>
+<rect x="882" y="624" width="34" height="34" fill="#f5d9d5" stroke="white"/>
+<rect x="916" y="624" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<text x="262" y="681.12" text-anchor="end" font-size="10">distance_to_coast_km</text>
+<text transform="translate(871.8 75) rotate(-65)" font-size="9">distance_to_coast_km</text>
+<rect x="270" y="658" width="34" height="34" fill="#d1d5f5" stroke="white"/>
+<rect x="304" y="658" width="34" height="34" fill="#f5d5d0" stroke="white"/>
+<rect x="338" y="658" width="34" height="34" fill="#f59688" stroke="white"/>
+<rect x="372" y="658" width="34" height="34" fill="#f5bcb3" stroke="white"/>
+<rect x="406" y="658" width="34" height="34" fill="#6578f5" stroke="white"/>
+<rect x="440" y="658" width="34" height="34" fill="#f5e3e1" stroke="white"/>
+<rect x="474" y="658" width="34" height="34" fill="#d1d6f5" stroke="white"/>
+<rect x="508" y="658" width="34" height="34" fill="#ebecf5" stroke="white"/>
+<rect x="542" y="658" width="34" height="34" fill="#f5d0ca" stroke="white"/>
+<rect x="576" y="658" width="34" height="34" fill="#bdc4f5" stroke="white"/>
+<rect x="610" y="658" width="34" height="34" fill="#7384f5" stroke="white"/>
+<rect x="644" y="658" width="34" height="34" fill="#8c9af5" stroke="white"/>
+<rect x="678" y="658" width="34" height="34" fill="#c1c8f5" stroke="white"/>
+<rect x="712" y="658" width="34" height="34" fill="#a8b2f5" stroke="white"/>
+<rect x="746" y="658" width="34" height="34" fill="#e2e5f5" stroke="white"/>
+<rect x="780" y="658" width="34" height="34" fill="#f5e3e1" stroke="white"/>
+<rect x="814" y="658" width="34" height="34" fill="#e5e7f5" stroke="white"/>
+<rect x="848" y="658" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="882" y="658" width="34" height="34" fill="#e1e3f5" stroke="white"/>
+<rect x="916" y="658" width="34" height="34" fill="#acb6f5" stroke="white"/>
+<text x="262" y="715.12" text-anchor="end" font-size="10">distance_to_settlement_km</text>
+<text transform="translate(905.8 75) rotate(-65)" font-size="9">distance_to_settlement_km</text>
+<rect x="270" y="692" width="34" height="34" fill="#f5eceb" stroke="white"/>
+<rect x="304" y="692" width="34" height="34" fill="#f5d0cb" stroke="white"/>
+<rect x="338" y="692" width="34" height="34" fill="#f5cec8" stroke="white"/>
+<rect x="372" y="692" width="34" height="34" fill="#f5e2e0" stroke="white"/>
+<rect x="406" y="692" width="34" height="34" fill="#f5edec" stroke="white"/>
+<rect x="440" y="692" width="34" height="34" fill="#f5a194" stroke="white"/>
+<rect x="474" y="692" width="34" height="34" fill="#f5edec" stroke="white"/>
+<rect x="508" y="692" width="34" height="34" fill="#eeeff5" stroke="white"/>
+<rect x="542" y="692" width="34" height="34" fill="#f5f0ef" stroke="white"/>
+<rect x="576" y="692" width="34" height="34" fill="#efeff5" stroke="white"/>
+<rect x="610" y="692" width="34" height="34" fill="#f1f1f5" stroke="white"/>
+<rect x="644" y="692" width="34" height="34" fill="#d1d6f5" stroke="white"/>
+<rect x="678" y="692" width="34" height="34" fill="#dde0f5" stroke="white"/>
+<rect x="712" y="692" width="34" height="34" fill="#d6daf5" stroke="white"/>
+<rect x="746" y="692" width="34" height="34" fill="#6f81f5" stroke="white"/>
+<rect x="780" y="692" width="34" height="34" fill="#8f9df5" stroke="white"/>
+<rect x="814" y="692" width="34" height="34" fill="#f5d9d5" stroke="white"/>
+<rect x="848" y="692" width="34" height="34" fill="#e1e3f5" stroke="white"/>
+<rect x="882" y="692" width="34" height="34" fill="#5f73f5" stroke="white"/>
+<rect x="916" y="692" width="34" height="34" fill="#8796f5" stroke="white"/>
+<text x="262" y="749.12" text-anchor="end" font-size="10">distance_to_center_km</text>
+<text transform="translate(939.8 75) rotate(-65)" font-size="9">distance_to_center_km</text>
+<rect x="270" y="726" width="34" height="34" fill="#f5efee" stroke="white"/>
+<rect x="304" y="726" width="34" height="34" fill="#f5c9c2" stroke="white"/>
+<rect x="338" y="726" width="34" height="34" fill="#f5bcb3" stroke="white"/>
+<rect x="372" y="726" width="34" height="34" fill="#f5e3e0" stroke="white"/>
+<rect x="406" y="726" width="34" height="34" fill="#c7cdf5" stroke="white"/>
+<rect x="440" y="726" width="34" height="34" fill="#f59384" stroke="white"/>
+<rect x="474" y="726" width="34" height="34" fill="#eeeff5" stroke="white"/>
+<rect x="508" y="726" width="34" height="34" fill="#d9ddf5" stroke="white"/>
+<rect x="542" y="726" width="34" height="34" fill="#f5d1cb" stroke="white"/>
+<rect x="576" y="726" width="34" height="34" fill="#e1e4f5" stroke="white"/>
+<rect x="610" y="726" width="34" height="34" fill="#bec5f5" stroke="white"/>
+<rect x="644" y="726" width="34" height="34" fill="#c1c8f5" stroke="white"/>
+<rect x="678" y="726" width="34" height="34" fill="#d8dbf5" stroke="white"/>
+<rect x="712" y="726" width="34" height="34" fill="#d2d6f5" stroke="white"/>
+<rect x="746" y="726" width="34" height="34" fill="#8695f5" stroke="white"/>
+<rect x="780" y="726" width="34" height="34" fill="#b4bcf5" stroke="white"/>
+<rect x="814" y="726" width="34" height="34" fill="#f5dad6" stroke="white"/>
+<rect x="848" y="726" width="34" height="34" fill="#acb6f5" stroke="white"/>
+<rect x="882" y="726" width="34" height="34" fill="#8796f5" stroke="white"/>
+<rect x="916" y="726" width="34" height="34" fill="#5f73f5" stroke="white"/></svg>

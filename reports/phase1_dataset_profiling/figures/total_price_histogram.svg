@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="500" viewBox="0 0 1050 500">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#22303c} .axis{stroke:#6b7280;stroke-width:1} .grid{stroke:#e5e7eb;stroke-width:1} .small{font-size:12px} .title{font-size:22px;font-weight:bold}</style>
+<text x="525.0" y="32" text-anchor="middle" class="title">Total land price (TL)</text>
+<rect x="65.0" y="65.0" width="30.9" height="375.0" fill="#3478b8" opacity=".78"/>
+<rect x="104.6" y="415.4" width="30.9" height="24.6" fill="#3478b8" opacity=".78"/>
+<rect x="144.2" y="427.0" width="30.9" height="13.0" fill="#3478b8" opacity=".78"/>
+<rect x="183.8" y="432.8" width="30.9" height="7.2" fill="#3478b8" opacity=".78"/>
+<rect x="223.3" y="438.6" width="30.9" height="1.4" fill="#3478b8" opacity=".78"/>
+<rect x="262.9" y="438.6" width="30.9" height="1.4" fill="#3478b8" opacity=".78"/>
+<rect x="302.5" y="437.1" width="30.9" height="2.9" fill="#3478b8" opacity=".78"/>
+<rect x="342.1" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="381.7" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="421.2" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="460.8" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="500.4" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="540.0" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="579.6" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="619.2" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="658.8" y="438.6" width="30.9" height="1.4" fill="#3478b8" opacity=".78"/>
+<rect x="698.3" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="737.9" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="777.5" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="817.1" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="856.7" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="896.2" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="935.8" y="440.0" width="30.9" height="0.0" fill="#3478b8" opacity=".78"/>
+<rect x="975.4" y="438.6" width="30.9" height="1.4" fill="#3478b8" opacity=".78"/>
+<text x="65" y="478" fill="#3478b8">price_tl</text>
+<line x1="65" y1="440" x2="1025" y2="440" class="axis"/>
+<text x="65" y="460" class="small">250,000</text>
+<text x="1025" y="460" text-anchor="end" class="small">700,000,000</text></svg>

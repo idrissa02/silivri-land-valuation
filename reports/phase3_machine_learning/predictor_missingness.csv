@@ -1,0 +1,22 @@
+variable,missing_count,missing_pct,treatment
+area_m2,0,0.0,median imputation + missingness indicator
+kaks_emsal,92,31.08108108108108,median imputation + missingness indicator
+distance_to_center_km,0,0.0,median imputation + missingness indicator
+distance_to_highway_km,0,0.0,median imputation + missingness indicator
+distance_to_main_road_km,0,0.0,median imputation + missingness indicator
+distance_to_bus_stop_km,0,0.0,median imputation + missingness indicator
+distance_to_school_km,0,0.0,median imputation + missingness indicator
+distance_to_hospital_km,0,0.0,median imputation + missingness indicator
+distance_to_park_km,0,0.0,median imputation + missingness indicator
+distance_to_coast_km,0,0.0,median imputation + missingness indicator
+distance_to_settlement_km,0,0.0,median imputation + missingness indicator
+NDVI_1,45,15.202702702702704,median imputation + missingness indicator
+NDBI_1,45,15.202702702702704,median imputation + missingness indicator
+MNDWI_1,45,15.202702702702704,median imputation + missingness indicator
+Slope_1,45,15.202702702702704,median imputation + missingness indicator
+Elevation_1,45,15.202702702702704,median imputation + missingness indicator
+imar_durumu,0,0.0,most-frequent imputation + missingness indicator
+tapu_durumu,0,0.0,most-frequent imputation + missingness indicator
+kimden,0,0.0,most-frequent imputation + missingness indicator
+gabari,97,32.770270270270274,most-frequent imputation + missingness indicator
+neighborhood,0,0.0,most-frequent imputation + missingness indicator

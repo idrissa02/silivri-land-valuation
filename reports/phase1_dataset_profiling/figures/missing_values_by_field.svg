@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#22303c} .axis{stroke:#6b7280;stroke-width:1} .grid{stroke:#e5e7eb;stroke-width:1} .small{font-size:12px} .title{font-size:22px;font-weight:bold}</style>
+<text x="550.0" y="30" text-anchor="middle" class="title">Missing values by field</text>
+<rect x="80.0" y="80.2" width="66.1" height="489.8" fill="#3478b8"/>
+<text transform="translate(113.1 580) rotate(55)" font-size="10">area_warning</text>
+<rect x="168.2" y="413.5" width="66.1" height="156.5" fill="#3478b8"/>
+<text transform="translate(201.2 580) rotate(55)" font-size="10">kaks_emsal</text>
+<rect x="256.4" y="405.0" width="66.1" height="165.0" fill="#3478b8"/>
+<text transform="translate(289.4 580) rotate(55)" font-size="10">gabari</text>
+<rect x="344.5" y="70.0" width="66.1" height="500.0" fill="#3478b8"/>
+<text transform="translate(377.6 580) rotate(55)" font-size="10">duplicate_listing_id</text>
+<rect x="432.7" y="80.2" width="66.1" height="489.8" fill="#3478b8"/>
+<text transform="translate(465.8 580) rotate(55)" font-size="10">area_review_status</text>
+<rect x="520.9" y="70.0" width="66.1" height="500.0" fill="#3478b8"/>
+<text transform="translate(554.0 580) rotate(55)" font-size="10">duplicate_review_status</text>
+<rect x="609.1" y="493.5" width="66.1" height="76.5" fill="#3478b8"/>
+<text transform="translate(642.2 580) rotate(55)" font-size="10">NDVI_1</text>
+<rect x="697.3" y="493.5" width="66.1" height="76.5" fill="#3478b8"/>
+<text transform="translate(730.3 580) rotate(55)" font-size="10">NDBI_1</text>
+<rect x="785.5" y="493.5" width="66.1" height="76.5" fill="#3478b8"/>
+<text transform="translate(818.5 580) rotate(55)" font-size="10">MNDWI_1</text>
+<rect x="873.6" y="493.5" width="66.1" height="76.5" fill="#3478b8"/>
+<text transform="translate(906.7 580) rotate(55)" font-size="10">Slope_1</text>
+<rect x="961.8" y="493.5" width="66.1" height="76.5" fill="#3478b8"/>
+<text transform="translate(994.9 580) rotate(55)" font-size="10">Elevation_1</text>
+<line x1="80" y1="570" x2="1060" y2="570" class="axis"/></svg>

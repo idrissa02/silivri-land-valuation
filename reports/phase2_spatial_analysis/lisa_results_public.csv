@@ -1,0 +1,297 @@
+cluster_category,significance_status,adjusted_p_value,record_key
+Not significant,Not significant,0.407774729242,1ee437fe-f693-4863-924c-e9cb783df718
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00432359550562,a93cecd4-87bf-41fd-a128-3db34dc1e704
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0188787401575,5cf7003a-3ccd-45a0-9f2d-48e865d47f39
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,53d64986-f9d5-43d7-acb2-8482e2a59c28
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,03bce595-ec9f-48ad-9d16-f561ab3b6eed
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,2fad157d-fbb2-4db9-854a-9dda640bb721
+High-Low,Significant (BH-FDR ≤ 0.05),0.017664516129,e50e4e5b-a8c3-4bdd-88a3-982ecb466088
+Not significant,Not significant,0.388064705882,b9d93ca9-fc21-48b4-90e7-58f931ca4f32
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00350526315789,faae8ea5-3a22-4a2e-9ed2-d88d5c960bfe
+Low-Low,Significant (BH-FDR ≤ 0.05),0.006216,2261df27-cf4e-409a-bc17-1840798c5113
+Not significant,Not significant,0.141791219512,b1c4b9fa-a3c5-4d96-bb30-68d3a7ca4e2d
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0498236024845,79b6758d-a430-4018-ab84-0b78b3031927
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00131555555556,6ac04207-e600-4ecb-ae3a-dc26bc9450ac
+Low-Low,Significant (BH-FDR ≤ 0.05),0.02664,4d1e2a37-2296-4237-98c8-5b988df7d62c
+High-High,Significant (BH-FDR ≤ 0.05),0.00131555555556,33d1f4d4-65f2-4fae-bc6c-f793d3453a47
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00164444444444,d840064d-c517-4877-97b1-38c464ca223d
+High-High,Significant (BH-FDR ≤ 0.05),0.0330231292517,4f73aa0c-dd92-4393-ab9f-28e63d2fdd4c
+High-Low,Significant (BH-FDR ≤ 0.05),0.0143066666667,1ebecada-526e-4e5f-a20f-2dc1be4a64ca
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00689708737864,a7e78753-d702-4688-8a50-ebfde772b91d
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,105a7833-6677-4b59-ab75-a52841388954
+Not significant,Not significant,0.345258867925,787de18e-153c-4e47-a6e6-6ab7611d926a
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,2452db4f-d8f0-4568-86d5-a7fe530003dd
+Not significant,Not significant,0.253390322581,4058b195-c67d-4512-bbe6-a8019ad2cacc
+Not significant,Not significant,0.287178039216,711f6b9c-bdce-425a-ad3d-bb20607cc9a4
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,33b1a09c-5bce-4ffd-8844-79e2f924d4b4
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0213654135338,5308c59e-faed-4384-beef-2d781a19c753
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,4a188179-1c8f-4bff-944a-1f98cbaf8b99
+Not significant,Not significant,0.298171428571,f2962c75-7fde-4b52-9452-1572374a48e8
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0146776859504,7e92f5f6-c1ba-4d14-be92-dd7f6b197885
+Not significant,Not significant,0.116241666667,e9fe24e4-3563-4452-b10c-cf6deddd2aa0
+Not significant,Not significant,0.112635789474,ebc12509-5a56-40fd-bd26-b47c10bab6cb
+Not significant,Not significant,0.358721189591,06992ceb-7e87-4838-befd-e5a0bdd13c4d
+High-High,Significant (BH-FDR ≤ 0.05),0.00789333333333,b15630e5-e7c2-4433-80cb-55e0f81bfbf5
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00164444444444,483a2b6b-bc5d-4951-b3df-11fc60e231c2
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00350526315789,97416b33-1a34-4221-b020-167c14f2b2c2
+Not significant,Not significant,0.148694835681,871ca79e-c553-4916-a147-50e912878a48
+Not significant,Not significant,0.112635789474,54cbd8d1-4e8d-4cd2-9bbf-947ecf6e1b87
+High-High,Significant (BH-FDR ≤ 0.05),0.00220895522388,29e1a6a4-1fbd-460f-b656-3bffed01eef4
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00220895522388,43e5c112-54ba-46c5-aea3-90d4eae7b27c
+Not significant,Not significant,0.427966666667,76af8c7d-9ff6-4225-b6f9-3546e41854f6
+High-High,Significant (BH-FDR ≤ 0.05),0.0208545454545,f7f0a7ab-cfe0-4b11-b29e-6f3363363e04
+Low-High,Significant (BH-FDR ≤ 0.05),0.0440155844156,110e9f54-3195-4f40-9823-1db544e1dad3
+Not significant,Not significant,0.227588381743,624ec681-91b5-4509-a56c-e9e22128f443
+Not significant,Not significant,0.08695,ed7a61e5-75ed-4436-a710-941bda2113b9
+Not significant,Not significant,0.4909,34226b03-090c-444d-b84c-05ea6dc05fd7
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00220895522388,8ad5b866-a49f-4a96-a71f-46e6e038f381
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00220895522388,8886b814-e911-4da1-8241-8752680adbc2
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00220895522388,821fe452-221e-44a3-9900-3615fa06a58f
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0032,f438d9e4-845b-4b99-939f-50e693fcc2bc
+Not significant,Not significant,0.0666891566265,80dd7223-c937-4736-8a81-e1f94c9f003c
+Low-High,Significant (BH-FDR ≤ 0.05),0.00674059405941,7e5bec8d-fc22-486a-8579-e9ac67892f0c
+Not significant,Not significant,0.147859047619,dca5c684-b1e6-44a2-a9a4-7a3bdfe16fa1
+Not significant,Not significant,0.43307862069,4c584a68-b40a-4297-865b-2ad8befda39a
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0118905982906,6eef71b2-7914-4655-9299-bdf5ed8d3f23
+Low-Low,Significant (BH-FDR ≤ 0.05),0.02664,57c0713d-545e-4c7c-9878-9328a98a5fd2
+Not significant,Not significant,0.0732300578035,cba37b2c-30fe-4685-9831-d4490d21ddc2
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00194098360656,2d64e13c-dcfc-4e8c-8f48-0fbe315174dc
+High-High,Significant (BH-FDR ≤ 0.05),0.00498526315789,17c3a2ee-f3f9-4805-b529-eedceab452fe
+Not significant,Not significant,0.209457627119,b7d71de6-fe61-4aa3-a429-2f682302eed6
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00477419354839,64cad837-cede-48c0-a0e8-44b3513031fd
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0235503649635,c9e9f3b7-6ef6-4f59-bf97-f4dea7886114
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00365432098765,228b96e0-2933-4de6-ad2a-f2bb4eb118b0
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00477419354839,3b6c8e3f-4f4b-4faa-89db-fb64a121b3f4
+Not significant,Not significant,0.128812060302,bce7c455-0f28-489a-b85c-02b2a7f2358e
+High-High,Significant (BH-FDR ≤ 0.05),0.00164444444444,9598d13b-cf8d-4c6c-9c1f-9dc72699940c
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00432359550562,e6bfbd9f-4449-4297-854a-a338bd75ecbc
+High-High,Significant (BH-FDR ≤ 0.05),0.00387619047619,7397746a-3245-4e59-a169-7532450a9204
+Not significant,Not significant,0.179686343612,bfa9be02-99c3-49bc-a83d-1a5bf8fe5aff
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,2bd96de0-ba2e-48b2-ab7e-9c8de35cf3fd
+Not significant,Not significant,0.124808247423,f5e55417-b68d-4bd1-91cd-8927948701fd
+Not significant,Not significant,0.373508148148,5edc620f-e750-4c8f-b533-8e5458cfceca
+Not significant,Not significant,0.21007257384,957e0429-0c12-4760-8948-7c61cddc3d2c
+Not significant,Not significant,0.10448,c1f158a7-15c0-4175-bda5-7a04c64a1843
+High-High,Significant (BH-FDR ≤ 0.05),0.00194098360656,6d3ca3cc-a8d1-42b8-8012-308f8e0c56d6
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,5b625ef5-3f5b-4864-a3b0-5a618277d5d0
+Not significant,Not significant,0.337709090909,1d1935b9-ad30-462b-a157-230d3e2713d5
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,12bdb61a-d184-4f3d-972d-042f28ca1bf6
+Low-Low,Significant (BH-FDR ≤ 0.05),0.006216,ddbaa5c6-d229-481b-a353-d1aed2df4602
+Not significant,Not significant,0.195667532468,f23bcf76-2169-4a23-96fc-7837b71362ed
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00387619047619,6cde044c-7cb7-4bf8-affc-ef8014126f18
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,e0dccd56-b1fe-47ff-8f61-4b5523ae3856
+High-High,Significant (BH-FDR ≤ 0.05),0.00164444444444,45ca5051-1dd4-4838-900a-2829f0034b91
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00711538461538,103c1259-7210-43d5-8b55-20f8e664682f
+High-High,Significant (BH-FDR ≤ 0.05),0.0464871794872,bedc4954-a44d-4f57-8856-0f7982a4e11d
+Not significant,Not significant,0.0666891566265,02269d8b-33b4-47c6-b040-2b24744402e6
+Not significant,Not significant,0.108165957447,54a4ce67-0f3d-45d3-ba16-87c09fbc21e8
+Not significant,Not significant,0.187380869565,46dadb94-190c-4db6-a969-4052bbc96bfc
+Not significant,Not significant,0.129796,6d478058-c87e-4b68-8721-784c0421f66f
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00408275862069,34cf14c2-5672-48fa-8b85-f2886d2c3515
+Not significant,Not significant,0.138278431373,5a580155-80cc-4dcb-8e0c-d73cbd00244e
+Low-Low,Significant (BH-FDR ≤ 0.05),0.02058125,fbf4b863-8eaa-48cf-b415-50b92e8f1745
+Not significant,Not significant,0.147859047619,4749be55-210f-4e69-a0e2-5cea282744c0
+Not significant,Not significant,0.0938696132597,4099667d-9c28-41aa-b578-c04ce8f56227
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00498526315789,90a5a3a8-821d-4c99-8027-4da394d2aff3
+Not significant,Not significant,0.350765543071,12f7bef1-d691-42d8-9f96-c03ce25c5ec3
+Not significant,Not significant,0.127310204082,9d3127a9-fa12-452d-ada2-26fc647811b9
+Not significant,Not significant,0.208717948718,e2807cc2-ca34-4a2a-aa82-f20075028f01
+Not significant,Not significant,0.402817391304,d8db4ea6-9cba-4a81-911b-8bf7a2d51af4
+Not significant,Not significant,0.0682395209581,1ecbd153-881c-462d-a155-30767b243c6f
+Not significant,Not significant,0.243160330579,e517d3ef-a2c1-4444-9cb6-4e2471435d25
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0246666666667,cebe68c9-9155-49ed-b059-328b447aa519
+Low-Low,Significant (BH-FDR ≤ 0.05),0.01776,ba6be4b3-0733-472d-8fa5-0299ac8b8ef5
+Not significant,Not significant,0.246788477366,8a15464f-7cb2-4439-90e8-b59a482da01b
+Not significant,Not significant,0.227588381743,44c985e5-fc93-43e3-b62b-399867921ef8
+Not significant,Not significant,0.253390322581,4f915606-c896-44b5-87ca-9780f2991d5d
+Not significant,Not significant,0.422265734266,9bdb710c-5345-499a-afff-78418a3983b9
+Not significant,Not significant,0.120087046632,6d5b21e2-95cd-498e-8bfb-827b7f944112
+Not significant,Not significant,0.303058461538,03f5961f-9e82-4703-80e6-b0e9c5f9d384
+Not significant,Not significant,0.187380869565,796a6a0a-7d95-42fd-b333-9ee0f65ebeba
+Not significant,Not significant,0.287178039216,a0b23b6d-d3ed-463f-ae7f-b0ed3c832649
+High-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,53d4a543-bd39-4d0c-bfbd-5291238114d0
+Not significant,Not significant,0.0683619047619,68be14a1-03de-4c90-80df-81c95aac0a35
+High-High,Significant (BH-FDR ≤ 0.05),0.00131555555556,4b577a46-e156-4e1a-84fc-3a6557a771f1
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0382251655629,94b7c5d7-b86c-4385-84fb-f4272be6c105
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00933333333333,e210d1ac-f02c-4de4-9d36-e11e3b776bd8
+High-High,Significant (BH-FDR ≤ 0.05),0.0470993710692,e70b84d5-e798-4ebe-b24c-fa2c23dc701b
+Not significant,Not significant,0.412714590747,4a0561ce-84c0-4f68-a91b-47aaf50e8ef6
+Not significant,Not significant,0.253390322581,8c2caca3-d6ed-4829-b900-e33ec07013ea
+Not significant,Not significant,0.172,5d5758c2-5c47-457a-a5ef-4823a800c302
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0109052631579,a422735a-9635-4b4d-8af9-4ce4314e198a
+Not significant,Not significant,0.172,bce91cd8-5a58-4352-86a1-8f583704b044
+Not significant,Not significant,0.414504964539,51668e18-2e42-4942-9a9c-355ec6254729
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,c9e93d90-1c89-4a4c-9b49-c174f044884c
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0208545454545,7973d71d-9eab-44ea-a2e4-97110b605d3b
+Not significant,Not significant,0.147857004831,6523dc77-040b-4ca8-ae94-29a01c5b6626
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,6e53469c-3229-400a-aace-11bfcfe4835a
+Not significant,Not significant,0.0996967032967,3f6ef84b-93e0-4067-9f3b-559cb17b5d91
+Not significant,Not significant,0.173750672646,bedde155-2198-4faa-b8b8-fa796c4dea81
+High-High,Significant (BH-FDR ≤ 0.05),0.00822222222222,fc8bc636-cf9f-47a8-b19c-d81dccfdc433
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00524166666667,72c9f9ca-2bab-4f30-9922-34b31b5927b1
+High-High,Significant (BH-FDR ≤ 0.05),0.00291830985915,c9c65f64-3e08-4c65-8862-9995ec472fd6
+High-High,Significant (BH-FDR ≤ 0.05),0.0435294117647,fffb4b93-172d-4c38-8999-4f4c47a24213
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,5c4cd568-698c-4506-b480-79f899bde365
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0405052631579,500469db-5cdb-41c5-a5d5-1d1f3aefb441
+Not significant,Not significant,0.147859047619,658b766e-bd68-4da5-b5ec-039055da1989
+Not significant,Not significant,0.295193774319,92dbe906-d7be-4b9a-96f3-3f6b5eed3c41
+Not significant,Not significant,0.0938696132597,ea494b76-4b86-4f4b-b172-c39b5f7da5bd
+Not significant,Not significant,0.150864516129,9396d9a4-ec39-40f1-9cb7-527cc672a17f
+Not significant,Not significant,0.0647951219512,0ce9d4a0-c8e6-4b81-ad94-c1fefecaf2b4
+Not significant,Not significant,0.432426297578,46d03d46-83fd-47c5-872d-5d66af90f890
+High-High,Significant (BH-FDR ≤ 0.05),0.0102159292035,25651928-14d4-41d5-a196-084cfd61d338
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,f7ca9f04-3cf6-4d44-b1eb-772de126a171
+Not significant,Not significant,0.158677625571,e4f75901-3264-4cc9-b511-08c7839129e5
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,9e6eb883-af67-4175-80ac-92dc788208a9
+Not significant,Not significant,0.358721189591,72350699-8ce1-4072-b106-bf919d228ff8
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00387619047619,41a2d067-d9e1-45eb-85df-b5df5081cb1a
+Not significant,Not significant,0.420236619718,3a26c831-3166-4ddc-9f9c-641f70029505
+Not significant,Not significant,0.0763816091954,86e975d8-beea-4a0c-9891-178f0b28fdce
+Not significant,Not significant,0.412714590747,258798e0-d327-4cdb-bf21-ee940d4600f7
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00365432098765,9cf06327-932a-49d6-816b-dc552efd2492
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0157704918033,297e343a-1659-472e-b031-dd3716246fae
+Not significant,Not significant,0.2562176,f7878998-cebd-43b0-8162-3578938e29a2
+Not significant,Not significant,0.148694835681,baabdb6c-15a3-4120-b379-49bc3380e14d
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00257391304348,34fbfc67-8ed3-450b-ba91-9c979ef7d6ce
+Not significant,Not significant,0.267222222222,12f32cd0-ba9b-4f6d-ab3c-b00be0b3304a
+Not significant,Not significant,0.054449382716,9cb02a6f-1cfe-464d-b9ce-e35767d9d96e
+Not significant,Not significant,0.113130890052,fefd47b5-cc2b-467d-9b89-5ac6519d7c98
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00365432098765,a901d812-22d0-4b78-a459-ea97726f7e3f
+Not significant,Not significant,0.133493069307,ce34766a-155d-418a-a950-d8892cee84be
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00841834862385,139425ed-896f-4164-bfbf-7086d35044b0
+Low-High,Significant (BH-FDR ≤ 0.05),0.0298055555556,b3e3609f-29b6-4902-8ea8-4f950e778786
+Not significant,Not significant,0.21727394958,6b75a90e-e6d6-4337-a02d-ef74c3865522
+Not significant,Not significant,0.209089361702,88cdffb5-43b4-4596-bf0b-bc3f9a5beffd
+Not significant,Not significant,0.438202061856,f6ee173f-96c5-4a00-9e9b-8f0be1307d99
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,ae5775bf-5748-427c-b77d-6b7e9b7d31d5
+Not significant,Not significant,0.253390322581,460e0009-7471-49b8-ace9-5a411421fefc
+Not significant,Not significant,0.150864516129,b6fca41e-bbe3-4baf-bf7a-779742a4fe13
+High-High,Significant (BH-FDR ≤ 0.05),0.0335466666667,bfeab506-959f-423a-b97b-c0517d3683f6
+Not significant,Not significant,0.0637398773006,7b7304fb-997f-4e54-ba33-9be38e54f858
+Not significant,Not significant,0.130622885572,f02cdc3f-c06a-48e5-aa26-c589c1d88867
+Not significant,Not significant,0.0938696132597,b7c0953e-f71e-4bb3-bece-ebeef507209f
+Not significant,Not significant,0.479238095238,69875367-15d2-4e04-af5c-f6cd444f6aac
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00194098360656,94654eb4-2454-464c-8093-39cd943732e9
+Not significant,Not significant,0.0938696132597,63854e3f-51a3-49a7-aa03-b727ff5aad35
+Not significant,Not significant,0.330439543726,491c0123-cef0-497c-a71a-e52ce2af17f2
+Not significant,Not significant,0.0713882352941,89d11ddb-7364-4cf1-a824-a545791c7228
+Not significant,Not significant,0.128812060302,9f84182b-c1be-4afd-b990-b51bf72535f3
+Not significant,Not significant,0.412714590747,5bddf157-761e-4b78-8b69-123bf763571d
+Not significant,Not significant,0.44268668942,8afa32e9-7016-4482-a979-31a1a7e4e41e
+Not significant,Not significant,0.0728748538012,5ff4a9c4-e6d7-4b56-ae61-7f8fe64a9e3d
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00220895522388,a0f19103-3d0d-49da-857a-691e931d1040
+Low-Low,Significant (BH-FDR ≤ 0.05),0.028979020979,d1fa4b94-b43b-4e0f-8552-1b85dd5ddccc
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0285503546099,23709389-5ab3-463b-9407-29f66872c2bf
+Not significant,Not significant,0.128812060302,b5433e82-b807-46a9-b53e-05027db8aa82
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0470993710692,76220f49-e9c7-402d-b2ec-e3ee777ef31a
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00164444444444,6e3cc611-a61a-4b33-8e01-c34379093288
+Not significant,Not significant,0.275291699605,9b7d044a-b8aa-4c35-8755-32375e345b19
+High-High,Significant (BH-FDR ≤ 0.05),0.0470993710692,69de8c92-5de2-4bb8-ba70-32ab57abbb29
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0230222222222,33a27ecb-5302-47af-9629-b640629e02b7
+High-High,Significant (BH-FDR ≤ 0.05),0.00131555555556,bd9e04ff-d3ea-4009-83c1-439982ad7b36
+High-High,Significant (BH-FDR ≤ 0.05),0.0163642276423,52d5f1b2-895e-4465-bd84-d037977e1213
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,e9936f85-8517-45ab-8256-a7b7e9c18bbf
+Not significant,Not significant,0.322888549618,cc0d61cd-974b-42d3-b6b4-9f332fa069ca
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,19cd4232-5f85-4bed-ac4a-647e8ea8ca4b
+Not significant,Not significant,0.260975298805,87b39fa9-2d92-46aa-9e24-e3b07c31ab8e
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00164444444444,377d37ed-378e-4cfa-baa5-63dae750e211
+Not significant,Not significant,0.4909,1f04d873-9142-4191-9eb4-698d30a4a1ac
+Not significant,Not significant,0.1776,e98b90f7-a6b4-406a-b529-5766c4780c2c
+Not significant,Not significant,0.39257810219,5fac5642-4e8b-43fd-8491-f717f9ef4fda
+High-High,Significant (BH-FDR ≤ 0.05),0.0302124137931,dab057c9-d353-4a94-b2a1-cf4fe61a6666
+Not significant,Not significant,0.308475095785,dc35a3dd-2bbf-4f7e-a5aa-88081c3e11e7
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,c7361eca-5c7c-4b27-918e-6da6d84383f2
+Not significant,Not significant,0.201991416309,980d6587-a565-4ef8-997b-ee2bc036757b
+Not significant,Not significant,0.104404347826,d8678ad9-9005-4f0c-9ace-1e35c20943cc
+Not significant,Not significant,0.0691834319527,1e990eb5-b236-4fb1-8b03-fc5749310f27
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00477419354839,5ec92d5c-e5cf-4893-8cc4-20fc8974e47d
+Low-High,Significant (BH-FDR ≤ 0.05),0.012793220339,259a44d6-7092-4a8d-b2d3-2d6c9e4868e0
+Not significant,Not significant,0.0732300578035,84fd4b4d-8983-45d4-af8d-609a915e89f0
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00579793814433,b8d8fcc9-7eac-4882-821b-a4c4bf398b54
+High-High,Significant (BH-FDR ≤ 0.05),0.0335466666667,9e71e906-d384-4b28-8a80-9757908e6dc9
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00822222222222,f876de65-366a-46bf-9026-1bc79282cb34
+High-High,Significant (BH-FDR ≤ 0.05),0.006216,3c82a200-16fe-437b-9485-6798dc35c50b
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,b6a8fa42-dbbc-463c-99dd-e88b5d7ba13f
+Not significant,Not significant,0.422265734266,93f54d57-d93b-44ec-bbcb-b7b3a85a622f
+Not significant,Not significant,0.148694835681,099036de-4d06-40ea-ad4e-9a75629c6bbf
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,b55c4faa-12bf-46f4-8ba9-2bab0715d7e8
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0448774193548,c1859065-b8ee-4715-8a51-2fa230ac425e
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0208545454545,62fd6076-9ac8-4cf3-a98f-72f899068d5a
+Not significant,Not significant,0.150615813953,d3df6508-a990-4ea9-8e81-2e3a43684ab2
+Not significant,Not significant,0.0784822857143,e62d88b6-f502-4c8a-bbd1-14b5b0dacf4a
+High-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,8ded2a4e-f250-41d3-b827-794996619ba6
+High-High,Significant (BH-FDR ≤ 0.05),0.00164444444444,093f2559-a942-4a41-b15d-fd68a42524ee
+Not significant,Not significant,0.127310204082,c5f251c6-f346-400f-8dc7-9dd1653f25d6
+Not significant,Not significant,0.388811721612,1f3282d3-6e1c-4842-9d73-b9512a9812b8
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,f69d6466-041c-4916-ad54-f4207b515962
+Not significant,Not significant,0.225158158996,a9e9ebc5-8e78-4a09-a4bb-cac4dcd41788
+Not significant,Not significant,0.348968421053,34580c06-f15f-43ed-9475-22c254d1035e
+High-High,Significant (BH-FDR ≤ 0.05),0.0310191780822,04b79be3-6faa-41fe-b7d7-7fe2d58a8f7e
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00365432098765,7cd2b525-bd70-4fa5-a390-eb5ddff81c88
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00408275862069,e125ec8d-9271-425a-8376-b0adebea4dcd
+High-High,Significant (BH-FDR ≤ 0.05),0.00131555555556,c4700fa9-5159-41e0-b9ba-c9a575c1f451
+Not significant,Not significant,0.415236749117,3309804a-eb1d-4049-8d49-4dc4b99e1043
+Low-Low,Significant (BH-FDR ≤ 0.05),0.01184,5a1e3cc1-8782-45ae-a152-041ea919b06f
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0285577464789,8c66e987-2b8b-4c78-8806-1b3c4da70750
+Not significant,Not significant,0.0929807909605,aac00c61-bd8e-4fa5-be54-b09203653c3a
+Not significant,Not significant,0.146419417476,7783dbe8-41b0-4636-b9da-f24707a4686c
+Not significant,Not significant,0.377481918819,eb3672ca-292b-4a22-952a-9eeaaf9e5204
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,a845d358-cf28-4cb9-8108-e298ccc49f76
+High-Low,Significant (BH-FDR ≤ 0.05),0.00194098360656,e8ade270-c487-41a4-a93f-af827c7b681c
+Not significant,Not significant,0.412714590747,dd5a32b6-02c3-4473-914d-3b800bb005e3
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0208545454545,cd92343d-152c-45cc-b037-3c96c97fb43e
+Not significant,Not significant,0.151258715596,90134760-9115-4086-b8b9-981f7886d583
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00408275862069,ba9d2810-e7fe-4d94-b960-1328e7a0a002
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0118905982906,2e157f59-f1a1-4073-a011-1cd28fa170d3
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00257391304348,54e947d6-c75d-44ff-8e70-703a8d481e60
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,5109d160-af49-499d-b122-bc8b9cb97db5
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00291830985915,35092295-828a-4810-817e-febf9ea7fea9
+Not significant,Not significant,0.44095890411,cbf76a32-2f8a-4cac-8b13-927ec43f9303
+Not significant,Not significant,0.107794652406,8cbd0859-8145-48fc-ab8b-3e7b6cf3338d
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,813db2a0-7f74-494f-80de-78e85841784d
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,8a6c33da-fec5-4cc5-99e9-ff7ae4fe12a2
+High-High,Significant (BH-FDR ≤ 0.05),0.00131555555556,5effe611-0195-432f-978c-8c1f7b59f968
+Not significant,Not significant,0.136772413793,f3e46370-a34f-4c3c-83f4-29da9c84858f
+Low-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,e33d3948-9917-4701-b329-8a79d405ccfc
+High-High,Significant (BH-FDR ≤ 0.05),0.0032,f8d61df9-0e84-4b97-b6a2-7f46a47ded14
+Not significant,Not significant,0.29068125,6304661e-e092-48e6-84cb-f9bb783ff06f
+Not significant,Not significant,0.42471358885,16313797-9675-4f2e-b91f-e95365d2baea
+High-High,Significant (BH-FDR ≤ 0.05),0.0232882352941,35eae40f-c715-4dbb-aac6-5cc54ddd368a
+High-High,Significant (BH-FDR ≤ 0.05),0.00131555555556,4f4303f8-374e-47c0-8cf2-171b584f79c0
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0187936507937,0e383c50-0529-4f78-bc2d-6b392b0bbd52
+Not significant,Not significant,0.250386885246,1f813dfc-baf4-47a5-ad14-a869b485061b
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,61f7ec80-f1ab-43f2-b686-1524f24520be
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00689708737864,9e4216f7-a90d-4576-ab99-9f680dc1a86c
+Not significant,Not significant,0.178254867257,65f08131-aaa8-4c29-abfd-8f4439f0872b
+Not significant,Not significant,0.169661818182,708407c0-e21a-4833-86ad-2e95a5a8ad4d
+Not significant,Not significant,0.295770542636,e93b3c82-1e59-4288-8668-db5cd55b6ec9
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0032,d9417ade-b876-453b-89c4-8dab384945e3
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00164444444444,1c901954-682c-49cc-9af7-123facbf9241
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00164444444444,43584268-0c98-446e-a167-7f0082e15a25
+Low-High,Significant (BH-FDR ≤ 0.05),0.0335466666667,e4253b2f-8e3f-4d1f-9d47-07dfd0dec5b4
+Not significant,Not significant,0.104404347826,70b3b912-7260-44af-8964-a4bef038f1b3
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00194098360656,69688a1b-b5f2-4143-97e5-0ccf168129d2
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00365432098765,cfa856e8-8909-4278-825f-ba7f178056ae
+High-Low,Significant (BH-FDR ≤ 0.05),0.000845714285714,7188f27a-3830-4d6e-a9f2-6d40766205f7
+Low-Low,Significant (BH-FDR ≤ 0.05),0.04958,8030d8d6-ff98-4b27-93e5-8f44d370a87d
+High-High,Significant (BH-FDR ≤ 0.05),0.00131555555556,8a8c93f9-9e8b-4588-81c6-9e37fbe76b35
+High-High,Significant (BH-FDR ≤ 0.05),0.00977857142857,32c5881b-de53-4e53-bd83-af7166dd981e
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,81d30dc1-ae03-400a-b513-02fb9aa604a5
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,d953a544-e8c2-4931-bba9-cba72961df85
+Not significant,Not significant,0.150615813953,35200f21-c142-4f6e-be2b-c995f4a5e26a
+Not significant,Not significant,0.10487311828,77f05e28-b3e3-4497-85e6-b30dd4261466
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00131555555556,df45a341-f659-4d33-acbd-ec0b9a2c1d47
+Not significant,Not significant,0.176542857143,f4f3893f-5da0-4839-8984-e919c3ea8945
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00194098360656,ad50e5ed-7542-44d4-b636-abc829d22f5c
+Not significant,Not significant,0.184740350877,e1e6e44d-8241-4e9a-b330-bd7ae975da38
+Not significant,Not significant,0.395563636364,fd595f63-4dbc-42f5-89bb-496d137c253a
+High-High,Significant (BH-FDR ≤ 0.05),0.000845714285714,6e40749b-2170-4cb1-85ff-057ac307c883
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00822222222222,e003d8ca-9164-4231-97c8-b5370a4af0f5
+High-High,Significant (BH-FDR ≤ 0.05),0.00194098360656,1cb89c58-59ee-4593-9137-a79d21832f8a
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0139294117647,81b485f6-e737-46db-81fd-52b3d50031c3
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00460444444444,42178a58-5059-445f-8e2a-99a9a8517869
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00914909090909,8702c2a9-2fc4-4f40-8aba-dd15282eed6b
+Low-Low,Significant (BH-FDR ≤ 0.05),0.0230222222222,6490d289-8b2b-4245-b598-f0822372d925
+Low-Low,Significant (BH-FDR ≤ 0.05),0.00131555555556,485e0fba-214c-4a55-b816-d21dd94500dc
+Not significant,Not significant,0.255938955823,c21a1dc5-29fb-4a7b-95d4-d2ad9ff1c3cb
+Not significant,Not significant,0.195844827586,8a15f040-2546-4829-bf65-f72e4658525f

@@ -1,0 +1,6 @@
+selected_model,target,fold,rmse_with_environment_tl_m2,mae_with_environment_tl_m2,r2_with_environment,rmse_without_environment_tl_m2,mae_without_environment_tl_m2,r2_without_environment
+Gradient Boosting,log_price_per_m2_tl,1,4662.37794,3920.129122,0.2146230128,4767.074383,4020.217259,0.178954778
+Gradient Boosting,log_price_per_m2_tl,2,8576.394354,6318.625883,-0.06234377999,8544.393464,6247.807243,-0.05443077569
+Gradient Boosting,log_price_per_m2_tl,3,2705.866975,1629.604004,0.3368490204,2705.866975,1629.604004,0.3368490204
+Gradient Boosting,log_price_per_m2_tl,4,2249.043743,1533.40262,0.5798291298,2076.144326,1468.407403,0.6419487311
+Gradient Boosting,log_price_per_m2_tl,5,6206.82454,5335.571549,0.2124594503,6371.595592,5509.91813,0.1700911541

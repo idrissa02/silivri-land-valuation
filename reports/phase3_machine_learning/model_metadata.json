@@ -1,0 +1,98 @@
+{
+  "selected_model": "Gradient Boosting",
+  "selected_target": "log_price_per_m2_tl",
+  "predictors": [
+    "area_m2",
+    "kaks_emsal",
+    "distance_to_center_km",
+    "distance_to_highway_km",
+    "distance_to_main_road_km",
+    "distance_to_bus_stop_km",
+    "distance_to_school_km",
+    "distance_to_hospital_km",
+    "distance_to_park_km",
+    "distance_to_coast_km",
+    "distance_to_settlement_km",
+    "NDVI_1",
+    "NDBI_1",
+    "MNDWI_1",
+    "Slope_1",
+    "Elevation_1",
+    "imar_durumu",
+    "tapu_durumu",
+    "kimden",
+    "gabari",
+    "neighborhood"
+  ],
+  "outer_spatial_cv_metrics": {
+    "r2_mean": 0.2562833666727745,
+    "r2_sd": 0.232568304352558,
+    "rmse_tl_m2_mean": 4880.10151043723,
+    "rmse_tl_m2_sd": 2603.840391054921,
+    "mae_tl_m2_mean": 3747.4666358699337,
+    "mae_tl_m2_sd": 2153.4954734526787,
+    "pooled_oof_metrics": {
+      "r2": 0.4882654441578551,
+      "rmse": 5650.491120243999,
+      "mae": 4024.3065102659307
+    }
+  },
+  "spatial_validation": {
+    "method": "KMeans geographic groups from EPSG:32635 coordinates; GroupKFold, 5 outer folds; nested GroupKFold inner tuning",
+    "kmeans_clusters": 5,
+    "group_sizes": {
+      "2": 72,
+      "3": 35,
+      "0": 44,
+      "4": 30,
+      "1": 115
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "n_validation": 115,
+        "n_train": 181,
+        "spatial_groups": "1"
+      },
+      {
+        "fold": 2,
+        "n_validation": 72,
+        "n_train": 224,
+        "spatial_groups": "2"
+      },
+      {
+        "fold": 3,
+        "n_validation": 44,
+        "n_train": 252,
+        "spatial_groups": "0"
+      },
+      {
+        "fold": 4,
+        "n_validation": 35,
+        "n_train": 261,
+        "spatial_groups": "3"
+      },
+      {
+        "fold": 5,
+        "n_validation": 30,
+        "n_train": 266,
+        "spatial_groups": "4"
+      }
+    ],
+    "coordinates_used_as_predictors": false,
+    "buffer_between_groups": false
+  },
+  "out_of_fold_residual_morans_i": {
+    "moran_i": 0.5434848605689029,
+    "expected_i": -0.003389830508474576,
+    "permutation_p_value": 0.0001,
+    "z_score_permutation": 20.875612394179534,
+    "permutations": 9999,
+    "n": 296,
+    "k": 8
+  },
+  "records": 296,
+  "unique_record_keys": 296,
+  "crs": "EPSG:32635",
+  "data_note": "Public record_key values are random join keys, not source listing identifiers."
+}

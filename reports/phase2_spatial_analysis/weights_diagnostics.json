@@ -1,0 +1,63 @@
+{
+  "seed": 20261215,
+  "permutations": 9999,
+  "weights": {
+    "6": {
+      "k_requested": 6,
+      "observations": 296,
+      "symmetric_neighbor_links": true,
+      "row_standardized": true,
+      "row_sum_min": 0.9999999999999997,
+      "row_sum_max": 1.0000000000000002,
+      "directed_knn_edges": 1776,
+      "symmetrized_undirected_edges": 1093,
+      "neighbor_count_min": 6,
+      "neighbor_count_mean": 7.385135135135135,
+      "neighbor_count_max": 14,
+      "islands": 0,
+      "component_count": 1,
+      "component_sizes": [
+        296
+      ],
+      "numeric_weights_symmetric_after_row_standardization": false
+    },
+    "8": {
+      "k_requested": 8,
+      "observations": 296,
+      "symmetric_neighbor_links": true,
+      "row_standardized": true,
+      "row_sum_min": 0.9999999999999997,
+      "row_sum_max": 1.0000000000000002,
+      "directed_knn_edges": 2368,
+      "symmetrized_undirected_edges": 1456,
+      "neighbor_count_min": 8,
+      "neighbor_count_mean": 9.837837837837839,
+      "neighbor_count_max": 16,
+      "islands": 0,
+      "component_count": 1,
+      "component_sizes": [
+        296
+      ],
+      "numeric_weights_symmetric_after_row_standardization": false
+    },
+    "10": {
+      "k_requested": 10,
+      "observations": 296,
+      "symmetric_neighbor_links": true,
+      "row_standardized": true,
+      "row_sum_min": 0.9999999999999997,
+      "row_sum_max": 1.0000000000000004,
+      "directed_knn_edges": 2960,
+      "symmetrized_undirected_edges": 1802,
+      "neighbor_count_min": 10,
+      "neighbor_count_mean": 12.175675675675675,
+      "neighbor_count_max": 21,
+      "islands": 0,
+      "component_count": 1,
+      "component_sizes": [
+        296
+      ],
+      "numeric_weights_symmetric_after_row_standardization": false
+    }
+  }
+}

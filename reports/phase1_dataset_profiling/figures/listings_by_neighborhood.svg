@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#22303c} .axis{stroke:#6b7280;stroke-width:1} .grid{stroke:#e5e7eb;stroke-width:1} .small{font-size:12px} .title{font-size:22px;font-weight:bold}</style>
+<text x="550.0" y="30" text-anchor="middle" class="title">Listings by neighborhood</text>
+<rect x="80.0" y="70.0" width="24.2" height="500.0" fill="#3478b8"/>
+<text transform="translate(92.1 580) rotate(55)" font-size="10">Çanta Balaban Mh.</text>
+<rect x="112.3" y="236.7" width="24.2" height="333.3" fill="#3478b8"/>
+<text transform="translate(124.5 580) rotate(55)" font-size="10">Selimpaşa Mh.</text>
+<rect x="144.7" y="283.0" width="24.2" height="287.0" fill="#3478b8"/>
+<text transform="translate(156.8 580) rotate(55)" font-size="10">Gümüşyaka Mh.</text>
+<rect x="177.0" y="403.3" width="24.2" height="166.7" fill="#3478b8"/>
+<text transform="translate(189.1 580) rotate(55)" font-size="10">Değirmenköy İsmetpaşa Mh.</text>
+<rect x="209.3" y="421.9" width="24.2" height="148.1" fill="#3478b8"/>
+<text transform="translate(221.5 580) rotate(55)" font-size="10">Çanta Sancaktepe Mh.</text>
+<rect x="241.7" y="431.1" width="24.2" height="138.9" fill="#3478b8"/>
+<text transform="translate(253.8 580) rotate(55)" font-size="10">Ortaköy Mh.</text>
+<rect x="274.0" y="468.1" width="24.2" height="101.9" fill="#3478b8"/>
+<text transform="translate(286.1 580) rotate(55)" font-size="10">Kavaklı İstiklal Mh.</text>
+<rect x="306.3" y="468.1" width="24.2" height="101.9" fill="#3478b8"/>
+<text transform="translate(318.5 580) rotate(55)" font-size="10">Cumhuriyet Mah.</text>
+<rect x="338.7" y="477.4" width="24.2" height="92.6" fill="#3478b8"/>
+<text transform="translate(350.8 580) rotate(55)" font-size="10">Büyük Çavuşlu Mh.</text>
+<rect x="371.0" y="477.4" width="24.2" height="92.6" fill="#3478b8"/>
+<text transform="translate(383.1 580) rotate(55)" font-size="10">Akören Mh.</text>
+<rect x="403.3" y="486.7" width="24.2" height="83.3" fill="#3478b8"/>
+<text transform="translate(415.5 580) rotate(55)" font-size="10">Büyük Kılıçlı Mh.</text>
+<rect x="435.7" y="486.7" width="24.2" height="83.3" fill="#3478b8"/>
+<text transform="translate(447.8 580) rotate(55)" font-size="10">Fener Mh.</text>
+<rect x="468.0" y="486.7" width="24.2" height="83.3" fill="#3478b8"/>
+<text transform="translate(480.1 580) rotate(55)" font-size="10">Değirmenköy Fevzipaşa Mh.</text>
+<rect x="500.3" y="495.9" width="24.2" height="74.1" fill="#3478b8"/>
+<text transform="translate(512.5 580) rotate(55)" font-size="10">Kadıköy Mh.</text>
+<rect x="532.7" y="495.9" width="24.2" height="74.1" fill="#3478b8"/>
+<text transform="translate(544.8 580) rotate(55)" font-size="10">Mimar Sinan Mh.</text>
+<rect x="565.0" y="514.4" width="24.2" height="55.6" fill="#3478b8"/>
+<text transform="translate(577.1 580) rotate(55)" font-size="10">Beyciler Mh.</text>
+<rect x="597.3" y="533.0" width="24.2" height="37.0" fill="#3478b8"/>
+<text transform="translate(609.5 580) rotate(55)" font-size="10">Büyük Sinekli Mh.</text>
+<rect x="629.7" y="533.0" width="24.2" height="37.0" fill="#3478b8"/>
+<text transform="translate(641.8 580) rotate(55)" font-size="10">Yeni Mah.</text>
+<rect x="662.0" y="542.2" width="24.2" height="27.8" fill="#3478b8"/>
+<text transform="translate(674.1 580) rotate(55)" font-size="10">Seymen Mahallesi</text>
+<rect x="694.3" y="542.2" width="24.2" height="27.8" fill="#3478b8"/>
+<text transform="translate(706.5 580) rotate(55)" font-size="10">Gazitepe Mah.</text>
+<rect x="726.7" y="542.2" width="24.2" height="27.8" fill="#3478b8"/>
+<text transform="translate(738.8 580) rotate(55)" font-size="10">Alipaşa Mh.</text>
+<rect x="759.0" y="542.2" width="24.2" height="27.8" fill="#3478b8"/>
+<text transform="translate(771.1 580) rotate(55)" font-size="10">Çeltik Mh.</text>
+<rect x="791.3" y="542.2" width="24.2" height="27.8" fill="#3478b8"/>
+<text transform="translate(803.5 580) rotate(55)" font-size="10">Semizkumlar Mah.</text>
+<rect x="823.7" y="542.2" width="24.2" height="27.8" fill="#3478b8"/>
+<text transform="translate(835.8 580) rotate(55)" font-size="10">Çayırdere Mh.</text>
+<rect x="856.0" y="551.5" width="24.2" height="18.5" fill="#3478b8"/>
+<text transform="translate(868.1 580) rotate(55)" font-size="10">Küçük Sinekli Mh.</text>
+<rect x="888.3" y="551.5" width="24.2" height="18.5" fill="#3478b8"/>
+<text transform="translate(900.5 580) rotate(55)" font-size="10">Kurfallı Mh.</text>
+<rect x="920.7" y="551.5" width="24.2" height="18.5" fill="#3478b8"/>
+<text transform="translate(932.8 580) rotate(55)" font-size="10">Kavaklı Hürriyet Mh.</text>
+<rect x="953.0" y="560.7" width="24.2" height="9.3" fill="#3478b8"/>
+<text transform="translate(965.1 580) rotate(55)" font-size="10">Küçük Kılıçlı Mh.</text>
+<rect x="985.3" y="560.7" width="24.2" height="9.3" fill="#3478b8"/>
+<text transform="translate(997.5 580) rotate(55)" font-size="10">Danamandıra Mh.</text>
+<rect x="1017.7" y="560.7" width="24.2" height="9.3" fill="#3478b8"/>
+<text transform="translate(1029.8 580) rotate(55)" font-size="10">Alibey Mah.</text>
+<line x1="80" y1="570" x2="1060" y2="570" class="axis"/></svg>
