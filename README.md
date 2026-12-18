@@ -2,7 +2,7 @@
 
 **Course:** CME434 — Geographic Information Systems
 **University:** Karabük University
-**Student:** IDRISSA DIAKARIDIA DIALLO · **Student number:** 2210213514
+**Students:** IDRISSA DIAKARIDIA DIALLO (2210213514); ADJA DJANGO KEITA (2210213513)
 **Supervisor:** Dr. Öğr. Üyesi Sohaib K. M. Abujayyab
 
 ## Project objective
@@ -92,9 +92,17 @@ The four phase reports provide the technical foundation and should be synthesize
 - **Phase 3 — Machine Learning Model Training and Evaluation:** predictors, missing-value handling, spatial validation, model comparison and baselines, SHAP, residual analysis, and limitations.
 - **Phase 4 — Web GIS Implementation and Verification:** application pages, exports, implementation checks, screenshots, and remaining limitations.
 
-The comprehensive report still needs a unified abstract and keywords, research questions and contribution, literature review with citations, consistent end-to-end methods and data provenance, integrated results and discussion, conclusions and future work, and a consolidated reference list. Reconcile reported values and figures against the phase artifacts before submission. No new results are asserted here.
+A comprehensive CME434 academic report has been prepared separately for submission. It synthesizes the four technical phase reports, verified model metadata, evaluation results, figures, and limitations. This private submission package is not included in the public repository; the phase reports remain available here as technical source documents.
 
-## Future publication links
+## Publication and access
 
-- **Public hosted application:** Pending deployment — URL not assigned.
-- **Zenodo DOI:** Pending deposit — DOI not assigned.
+- **Hosted Web GIS application:** [Open the Streamlit application](https://silivri-land-valuation-2tnyhyxy4g3icj9l4t6dyh.streamlit.app/)
+- **GitHub repository:** [idrissa02/silivri-land-valuation](https://github.com/idrissa02/silivri-land-valuation)
+- **GitHub release:** [v1.0.0](https://github.com/idrissa02/silivri-land-valuation/releases/tag/v1.0.0)
+- **Zenodo version DOI:** [10.5281/zenodo.25399000](https://doi.org/10.5281/zenodo.25399000)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25399000.svg)](https://doi.org/10.5281/zenodo.25399000)
+
+The Zenodo DOI refers to the archived v1.0.0 release. The public repository contains sanitized prepared data and does not include the original private listing HTML or every upstream GIS preprocessing source.
+
+**Access check (19 December 2026):** the hosted app endpoint redirected to Streamlit authentication; unauthenticated access was not confirmed.
