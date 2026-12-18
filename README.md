@@ -41,7 +41,8 @@ silivri-land-valuation/
 │   ├── phase1_dataset_profiling/
 │   ├── phase2_spatial_analysis/
 │   ├── phase3_machine_learning/ # Includes saved model and evaluation artifacts
-│   └── phase4_webgis/            # Implementation report and screenshots
+│   ├── phase4_webgis/            # Implementation report and screenshots
+│   └── final_report/             # Comprehensive report PDF, references, and figures
 ├── phase1_dataset_profiling.py
 ├── requirements.txt
 └── README.md
@@ -92,7 +93,7 @@ The four phase reports provide the technical foundation and should be synthesize
 - **Phase 3 — Machine Learning Model Training and Evaluation:** predictors, missing-value handling, spatial validation, model comparison and baselines, SHAP, residual analysis, and limitations.
 - **Phase 4 — Web GIS Implementation and Verification:** application pages, exports, implementation checks, screenshots, and remaining limitations.
 
-A comprehensive CME434 academic report has been prepared separately for submission. It synthesizes the four technical phase reports, verified model metadata, evaluation results, figures, and limitations. This private submission package is not included in the public repository; the phase reports remain available here as technical source documents.
+The comprehensive CME434 academic report is included in `reports/final_report/` as a submission-ready PDF, with its figure assets and APA references. It synthesizes the four technical phase reports, model metadata, evaluation results, figures, and limitations. The public package excludes raw listing HTML, source listing IDs and URLs, seller contact details, and upstream private GIS inputs.
 
 ## Publication and access
 
@@ -105,4 +106,4 @@ A comprehensive CME434 academic report has been prepared separately for submissi
 
 The Zenodo DOI refers to the archived v1.0.0 release. The public repository contains sanitized prepared data and does not include the original private listing HTML or every upstream GIS preprocessing source.
 
-**Access check (19 December 2026):** the hosted app endpoint redirected to Streamlit authentication; unauthenticated access was not confirmed.
+**Application check:** the project team has confirmed that the hosted application loads and displays the required student and supervisor information.
